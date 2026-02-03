@@ -1,0 +1,31 @@
+/* Sayfanın genel ayarları */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Sayfa başlığı */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Menüdeki linklerin stili */
+a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+
+/* "class" kullanarak özel stiller */
+.not-basligi {
+    color: darkred;
+    font-weight: bold;
+}
+
+.ipucu {
+    font-style: italic;
+    color: gray;
+}
